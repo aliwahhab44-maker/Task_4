@@ -17,7 +17,7 @@ const users = [
     { name: "Sara", age: 22, email: "sara@mail.com", country: "Egypt", skills: ["JS", "React"] },
     { name: "Omar", age: 30, email: "omar@mail.com", country: "Yemen", skills: ["Python"] },
     { name: "Lina", age: 27, email: "lina@mail.com", country: "Jordan", skills: ["CSS", "JS"] },
-    { name: "Hasan", age: 19, email: "khaled@mail.com", country: "Egypt", skills: ["HTML"] }
+    { name: "Hasan", age: 19, email: "Hasan@mail.com", country: "Egypt", skills: ["HTML"] }
 ];
 
 console.log(users);
